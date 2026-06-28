@@ -1,0 +1,111 @@
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\MainWindow.g.cs
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\App.g.cs
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp_MarkupCompile.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp_MarkupCompile.lref
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\bin\Debug\ClientApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\bin\Debug\ClientApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\bin\Debug\ClientApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\MainWindow.baml
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp.g.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp.Properties.Resources.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp.csproj.GenerateResource.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\bin\Debug\ClientLib.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\bin\Debug\ClientLib.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientApp\obj\Debug\ClientApp.csproj.Up2Date
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\MainWindow.g.cs
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\App.g.cs
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp_MarkupCompile.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp_MarkupCompile.lref
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\bin\Debug\ClientApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\bin\Debug\ClientApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\bin\Debug\ClientApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\bin\Debug\ClientLib.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\bin\Debug\ClientLib.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\MainWindow.baml
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp.g.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp.Properties.Resources.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp.csproj.GenerateResource.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Lab4\ClientApp\obj\Debug\ClientApp.csproj.Up2Date
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientLib.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientLib.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\MainWindow.g.cs
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\App.g.cs
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp_MarkupCompile.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp_MarkupCompile.lref
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\MainWindow.baml
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.g.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.Properties.Resources.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.GenerateResource.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.Up2Date
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.pdb
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientApp.exe.config
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientApp.exe
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientApp.pdb
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientLib.dll
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientLib.pdb
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.AssemblyReference.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\MainWindow.g.cs
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\App.g.cs
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp_MarkupCompile.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp_MarkupCompile.lref
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\MainWindow.baml
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.g.resources
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.Properties.Resources.resources
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.GenerateResource.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.Up2Date
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.exe
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientLib.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\bin\Debug\ClientLib.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\MainWindow.g.cs
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\App.g.cs
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp_MarkupCompile.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp_MarkupCompile.lref
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\MainWindow.baml
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.g.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.Properties.Resources.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.GenerateResource.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.csproj.Up2Date
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientApp\obj\Debug\ClientApp.pdb
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\bin\Debug\ClientApp.exe.config
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\bin\Debug\ClientApp.exe
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\bin\Debug\ClientApp.pdb
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\bin\Debug\ClientLib.pdb
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\ClientApp.csproj.AssemblyReference.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\MainWindow.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\App.g.cs
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\ClientApp_MarkupCompile.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\ClientApp_MarkupCompile.lref
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\MainWindow.baml
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\ClientApp.g.resources
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\ClientApp.Properties.Resources.resources
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\ClientApp.csproj.GenerateResource.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\ClientApp.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\ClientApp.csproj.Up2Date
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\ClientApp.exe
+C:\Users\Ярослав\OneDrive\Desktop\Жизнь\Резюме\Сокеты\Task1\ClientApp\obj\Debug\ClientApp.pdb

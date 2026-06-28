@@ -1,0 +1,18 @@
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientLib\ClientLib\bin\Debug\ClientLib.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientLib\ClientLib\bin\Debug\ClientLib.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientLib\ClientLib\obj\Debug\ClientLib.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientLib\ClientLib\obj\Debug\ClientLib.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientLib\ClientLib\obj\Debug\ClientLib.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ClientLib\ClientLib\obj\Debug\ClientLib.pdb
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\bin\Debug\ClientLib.dll
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\bin\Debug\ClientLib.pdb
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\obj\Debug\ClientLib.csproj.AssemblyReference.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\obj\Debug\ClientLib.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\obj\Debug\ClientLib.dll
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\obj\Debug\ClientLib.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\bin\Debug\ClientLib.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\bin\Debug\ClientLib.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\obj\Debug\ClientLib.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\obj\Debug\ClientLib.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\obj\Debug\ClientLib.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task1\ClientLib\ClientLib\obj\Debug\ClientLib.pdb

@@ -1,0 +1,32 @@
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\ConsoleApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\ConsoleApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\ConsoleApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\CPUController.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\CPUController.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.csproj.Up2Date
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.exe.config
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\ConsoleApp.exe.config
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\ConsoleApp.exe
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\ConsoleApp.pdb
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\CPUController.dll
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\CPUController.pdb
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.csproj.AssemblyReference.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.csproj.Up2Date
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.exe
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\ConsoleApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\ConsoleApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\ConsoleApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\CPUController.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\bin\Debug\CPUController.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.csproj.Up2Date
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\ConsoleAppServer\obj\Debug\ConsoleApp.pdb

@@ -1,0 +1,12 @@
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\CPUController\bin\Debug\CPUController.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\CPUController\bin\Debug\CPUController.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\CPUController\obj\Debug\CPUController.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\CPUController\obj\Debug\CPUController.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\CPUController\obj\Debug\CPUController.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\CPUController\obj\Debug\CPUController.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\CPUController\bin\Debug\CPUController.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\CPUController\bin\Debug\CPUController.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\CPUController\obj\Debug\CPUController.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\CPUController\obj\Debug\CPUController.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\CPUController\obj\Debug\CPUController.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\CPUController\obj\Debug\CPUController.pdb

@@ -1,0 +1,41 @@
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.Form1.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.Properties.Resources.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.GenerateResource.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\WindowApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\WindowApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\WindowApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\CPUController.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\CPUController.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.Up2Date
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.exe.config
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\WindowApp.exe.config
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\WindowApp.exe
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\WindowApp.pdb
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\CPUController.dll
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\CPUController.pdb
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.AssemblyReference.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.Form1.resources
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.Properties.Resources.resources
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.GenerateResource.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.CoreCompileInputs.cache
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.Up2Date
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.exe
+C:\Users\Ярослав\source\repos\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\WindowApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\WindowApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\WindowApp.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\CPUController.dll
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\bin\Debug\CPUController.pdb
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.AssemblyReference.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.exe.config
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.Form1.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.Properties.Resources.resources
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.GenerateResource.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.CoreCompileInputs.cache
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.csproj.Up2Date
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.exe
+D:\НГТУ\4 семестр\ТиМП\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\ВСЯ 4 ЛАБА\Task2\WindowApp\obj\Debug\WindowApp.pdb

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041D\u0413\u0422\u0423\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0438\u041C\u041F\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\Task2\\WindowApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3C1339-DE67-4FA1-910F-E4AA439C3592}|WindowApp.csproj|d:\\\u043D\u0433\u0442\u0443\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0442\u0438\u043C\u043F\\\u0432\u0441\u044F 4 \u043B\u0430\u0431\u0430\\\u0432\u0441\u044F 4 \u043B\u0430\u0431\u0430\\\u0432\u0441\u044F 4 \u043B\u0430\u0431\u0430\\task2\\windowapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3C1339-DE67-4FA1-910F-E4AA439C3592}|WindowApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3C1339-DE67-4FA1-910F-E4AA439C3592}|WindowApp.csproj|d:\\\u043D\u0433\u0442\u0443\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0442\u0438\u043C\u043F\\\u0432\u0441\u044F 4 \u043B\u0430\u0431\u0430\\\u0432\u0441\u044F 4 \u043B\u0430\u0431\u0430\\\u0432\u0441\u044F 4 \u043B\u0430\u0431\u0430\\task2\\windowapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3C1339-DE67-4FA1-910F-E4AA439C3592}|WindowApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3C1339-DE67-4FA1-910F-E4AA439C3592}|WindowApp.csproj|D:\\\u041D\u0413\u0422\u0423\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0438\u041C\u041F\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\Task2\\WindowApp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4C3C1339-DE67-4FA1-910F-E4AA439C3592}|WindowApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041D\u0413\u0422\u0423\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0438\u041C\u041F\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\Task2\\WindowApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\\u041D\u0413\u0422\u0423\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0438\u041C\u041F\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\Task2\\WindowApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T13:11:44.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u041D\u0413\u0422\u0423\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0438\u041C\u041F\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\Task2\\WindowApp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\\u041D\u0413\u0422\u0423\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0438\u041C\u041F\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\Task2\\WindowApp\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T16:28:16.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\\u041D\u0413\u0422\u0423\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0438\u041C\u041F\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\Task2\\WindowApp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\\u041D\u0413\u0422\u0423\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0422\u0438\u041C\u041F\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\\u0412\u0421\u042F 4 \u041B\u0410\u0411\u0410\\Task2\\WindowApp\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T16:26:06.94Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 58,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
